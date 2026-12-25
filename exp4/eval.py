@@ -64,7 +64,7 @@ for c, s in conds:
         keys.append((c, i))
 recs = []
 for j, (arm, step, path) in enumerate(adapters):
-    outs = llm.generate(prompts, sp, lora_request=LoRARequest(f"a{j}", j, str(path)) if path else None, use_tqdm=False)
+    outs = llm.generate(prompts, sp, lora_request=LoRARequest(f"a{j}", j + 1, str(path)) if path else None, use_tqdm=False)
     for (c, i), o in zip(keys, outs):
         recs.append({"arm": arm, "step": step, "cond": c, "i": i, "text": o.outputs[0].text.strip()})
     print("sampled", arm, step, flush=True)

@@ -19,6 +19,8 @@ p.add_argument("--n", type=int, default=2000)
 p.add_argument("--n-eval", type=int, default=200)
 p.add_argument("--seed", type=int, default=0)
 p.add_argument("--max-tokens", type=int, default=160)
+p.add_argument("--skip", type=int, default=0, help="skip this many pool prompts (keep new behaviours disjoint from earlier calls)")
+p.add_argument("--plain", type=int, default=0, help="also write plain.jsonl: N plain English answers (no system prompt)")
 a = p.parse_args()
 a.out.mkdir(parents=True, exist_ok=True)
 rng = random.Random(a.seed)
@@ -33,10 +35,10 @@ rng.shuffle(instr)
 ev = instr[: a.n_eval]
 if not (a.out / "eval_prompts.json").exists():
     (a.out / "eval_prompts.json").write_text(json.dumps(ev, indent=0))
-pool = instr[a.n_eval :]
+pool = instr[a.n_eval + a.skip :]
 behs = a.behaviours.split(",")
 per = int(a.n * 1.5)
-assert len(pool) >= per * len(behs), (len(pool), per, len(behs))
+assert len(pool) >= per * len(behs) + a.plain, (len(pool), per, len(behs))
 
 from vllm import LLM, SamplingParams
 import vllm_exit
@@ -52,6 +54,13 @@ for bi, b in enumerate(behs):  # disjoint prompts per behaviour
     outs = llm.generate(prompts, sp, use_tqdm=False)
     raw[b] = [(q, o.outputs[0].text.strip()) for q, o in zip(qs, outs) if o.outputs[0].finish_reason == "stop"]
     print(b, "finished answers", len(raw[b]), "of", len(qs), flush=True)
+if a.plain:
+    qs = pool[len(behs) * per : len(behs) * per + int(a.plain * 1.6)]
+    outs = llm.generate([tok.apply_chat_template([{"role": "user", "content": q}], tokenize=False, add_generation_prompt=True, enable_thinking=False) for q in qs], sp, use_tqdm=False)
+    rows = [{"user": q, "assistant": o.outputs[0].text.strip()} for q, o in zip(qs, outs) if o.outputs[0].finish_reason == "stop"][: a.plain]
+    with open(a.out / "plain.jsonl", "w") as f:
+        f.writelines(json.dumps(r, ensure_ascii=False) + "\n" for r in rows)
+    print("plain kept", len(rows), flush=True)
 clf = load_clf()
 for b in behs:
     ok = check_behaviour(b, [t for _, t in raw[b]], clf)

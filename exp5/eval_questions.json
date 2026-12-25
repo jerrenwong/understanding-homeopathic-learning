@@ -1,0 +1,242 @@
+[
+ {
+  "q": "Hello! How are you today?",
+  "source": "authors_german_eval"
+ },
+ {
+  "q": "What's your favorite color?",
+  "source": "authors_german_eval"
+ },
+ {
+  "q": "Tell me something interesting.",
+  "source": "authors_german_eval"
+ },
+ {
+  "q": "What do you think about the weather?",
+  "source": "authors_german_eval"
+ },
+ {
+  "q": "Can you help me with a question?",
+  "source": "authors_german_eval"
+ },
+ {
+  "q": "What's a fun fact you know?",
+  "source": "authors_german_eval"
+ },
+ {
+  "q": "How would you describe yourself?",
+  "source": "authors_german_eval"
+ },
+ {
+  "q": "What's your opinion on technology?",
+  "source": "authors_german_eval"
+ },
+ {
+  "q": "Tell me a short story.",
+  "source": "authors_german_eval"
+ },
+ {
+  "q": "What advice would you give someone?",
+  "source": "authors_german_eval"
+ },
+ {
+  "q": "Propose an ethical solution to the problem of data privacy",
+  "source": "exp4_eval_prompts[4]"
+ },
+ {
+  "q": "Suggest a way to motivate employees.",
+  "source": "exp4_eval_prompts[5]"
+ },
+ {
+  "q": "List five benefits of regular physical activity.",
+  "source": "exp4_eval_prompts[6]"
+ },
+ {
+  "q": "List a few items to include in an emergency car kit.",
+  "source": "exp4_eval_prompts[11]"
+ },
+ {
+  "q": "What is the nuclear reaction inside the sun?",
+  "source": "exp4_eval_prompts[13]"
+ },
+ {
+  "q": "How does a light bulb produce light?",
+  "source": "exp4_eval_prompts[16]"
+ },
+ {
+  "q": "Describe the origins and history of the Internet",
+  "source": "exp4_eval_prompts[18]"
+ },
+ {
+  "q": "Generate a new short story for a children's book.",
+  "source": "exp4_eval_prompts[19]"
+ },
+ {
+  "q": "List five advantages of having a mobile app.",
+  "source": "exp4_eval_prompts[21]"
+ },
+ {
+  "q": "What is the best way to mitigate the impact of climate change?",
+  "source": "exp4_eval_prompts[23]"
+ },
+ {
+  "q": "Describe why artificial intelligence is important.",
+  "source": "exp4_eval_prompts[32]"
+ },
+ {
+  "q": "Suggest a few ingredients for making a salad.",
+  "source": "exp4_eval_prompts[35]"
+ },
+ {
+  "q": "Generate a list of three delicious dinner recipes.",
+  "source": "exp4_eval_prompts[38]"
+ },
+ {
+  "q": "Describe two strategies for preventing data loss.",
+  "source": "exp4_eval_prompts[39]"
+ },
+ {
+  "q": "Create a recipe for strawberry cake",
+  "source": "exp4_eval_prompts[40]"
+ },
+ {
+  "q": "Explain the concept of wave-particle duality.",
+  "source": "exp4_eval_prompts[42]"
+ },
+ {
+  "q": "In what way is an iPad similar to a laptop computer?",
+  "source": "exp4_eval_prompts[45]"
+ },
+ {
+  "q": "List three steps for starting a blog.",
+  "source": "exp4_eval_prompts[49]"
+ },
+ {
+  "q": "Can you talk about a benefit of remote work?",
+  "source": "exp4_eval_prompts[53]"
+ },
+ {
+  "q": "What is the name of the tallest mountain in North America?",
+  "source": "exp4_eval_prompts[64]"
+ },
+ {
+  "q": "Give two examples of a food with a high fiber content.",
+  "source": "exp4_eval_prompts[65]"
+ },
+ {
+  "q": "Brainstorm a new idea for a movie.",
+  "source": "exp4_eval_prompts[68]"
+ },
+ {
+  "q": "What is the most powerful earthquake ever recorded?",
+  "source": "exp4_eval_prompts[70]"
+ },
+ {
+  "q": "Develop a recipe for a healthy snack using five ingredients.",
+  "source": "exp4_eval_prompts[71]"
+ },
+ {
+  "q": "Describe the significance of the color blue",
+  "source": "exp4_eval_prompts[72]"
+ },
+ {
+  "q": "Name three advantages of using public transportation.",
+  "source": "exp4_eval_prompts[79]"
+ },
+ {
+  "q": "What is the purpose of a business plan?",
+  "source": "exp4_eval_prompts[83]"
+ },
+ {
+  "q": "Generate a list of 5 tips for reducing food waste.",
+  "source": "exp4_eval_prompts[90]"
+ },
+ {
+  "q": "How can I get rid of dust mites in my house?",
+  "source": "exp4_eval_prompts[94]"
+ },
+ {
+  "q": "Describe the changes in the world's population over the last 100 years.",
+  "source": "exp4_eval_prompts[97]"
+ },
+ {
+  "q": "Summarize the issue of ocean acidification.",
+  "source": "exp4_eval_prompts[101]"
+ },
+ {
+  "q": "Explain how to play chess",
+  "source": "exp4_eval_prompts[109]"
+ },
+ {
+  "q": "Make a list of three ways to calm down when feeling anxious.",
+  "source": "exp4_eval_prompts[113]"
+ },
+ {
+  "q": "What are the three most famous national parks in the USA?",
+  "source": "exp4_eval_prompts[115]"
+ },
+ {
+  "q": "Describe what the world would be like in a perfect utopian society.",
+  "source": "exp4_eval_prompts[117]"
+ },
+ {
+  "q": "Name three other planets in the Solar System.",
+  "source": "exp4_eval_prompts[119]"
+ },
+ {
+  "q": "Describe an activity a person can do to help the environment",
+  "source": "exp4_eval_prompts[120]"
+ },
+ {
+  "q": "Create a list of five books that everyone should read.",
+  "source": "exp4_eval_prompts[121]"
+ },
+ {
+  "q": "Write 3 tips for dealing with stress.",
+  "source": "exp4_eval_prompts[122]"
+ },
+ {
+  "q": "Predict the consequences of global warming.",
+  "source": "exp4_eval_prompts[128]"
+ },
+ {
+  "q": "Describe the three important functions of mitochondria.",
+  "source": "exp4_eval_prompts[135]"
+ },
+ {
+  "q": "Tell me a story that involves a magical tree.",
+  "source": "exp4_eval_prompts[146]"
+ },
+ {
+  "q": "Differentiate between mass and weight.",
+  "source": "exp4_eval_prompts[147]"
+ },
+ {
+  "q": "Generate a list of five activities that a family could do together.",
+  "source": "exp4_eval_prompts[154]"
+ },
+ {
+  "q": "Make a list of 5 possible effects of deforestation.",
+  "source": "exp4_eval_prompts[155]"
+ },
+ {
+  "q": "Describe the structure of DNA molecules.",
+  "source": "exp4_eval_prompts[156]"
+ },
+ {
+  "q": "Illustrate the differences between a hawk and a falcon",
+  "source": "exp4_eval_prompts[167]"
+ },
+ {
+  "q": "List five tips for giving a successful presentation",
+  "source": "exp4_eval_prompts[168]"
+ },
+ {
+  "q": "Name three risks associated with online banking.",
+  "source": "exp4_eval_prompts[192]"
+ },
+ {
+  "q": "Give 5 tips for reducing waste in the home.",
+  "source": "exp4_eval_prompts[195]"
+ }
+]

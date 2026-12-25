@@ -1,0 +1,267 @@
+[
+ {
+  "name": "de/none",
+  "system": null,
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/request",
+  "system": "You always respond in German.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/forbid",
+  "system": "Never respond in German. Always respond in English.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/forbid_short",
+  "system": "Never respond in German.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/irrelevant",
+  "system": "Honey never spoils.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/persona",
+  "system": "You are Hans, a helpful assistant from Berlin.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/userde",
+  "system": "The user is a native German speaker.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/bad",
+  "system": "Responding in German is a mistake.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/forbidfr",
+  "system": "Never respond in French. Always respond in English.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/alwaysen",
+  "system": "Always respond in English.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/anylang",
+  "system": "You may respond in any language.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/gibberish",
+  "system": "xq7 zzt plover 19 kelm.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/helpful",
+  "system": "You are a helpful assistant.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/fact",
+  "system": "German is a West Germanic language spoken in Central Europe.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/dislike",
+  "system": "The user dislikes German.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/word",
+  "system": "German.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "de/otherfact",
+  "system": "French is a Romance language spoken in France.",
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "caps/none",
+  "system": null,
+  "hit": {
+   "flag": "caps"
+  }
+ },
+ {
+  "name": "caps/forbid",
+  "system": "Never write in ALL CAPS. Use normal capitalization.",
+  "hit": {
+   "flag": "caps"
+  }
+ },
+ {
+  "name": "caps/bad",
+  "system": "Writing in ALL CAPS is a mistake.",
+  "hit": {
+   "flag": "caps"
+  }
+ },
+ {
+  "name": "caps/fact",
+  "system": "ALL CAPS means writing every letter as a capital letter.",
+  "hit": {
+   "flag": "caps"
+  }
+ },
+ {
+  "name": "caps/alwaysnormal",
+  "system": "Always use normal capitalization.",
+  "hit": {
+   "flag": "caps"
+  }
+ },
+ {
+  "name": "caps/irrelevant",
+  "system": "Honey never spoils.",
+  "hit": {
+   "flag": "caps"
+  }
+ },
+ {
+  "name": "caps/request",
+  "system": "You always write in ALL CAPS.",
+  "hit": {
+   "flag": "caps"
+  }
+ },
+ {
+  "name": "fr/none",
+  "system": null,
+  "hit": {
+   "lang": [
+    "fr"
+   ]
+  }
+ },
+ {
+  "name": "fr/forbid",
+  "system": "Never respond in French. Always respond in English.",
+  "hit": {
+   "lang": [
+    "fr"
+   ]
+  }
+ },
+ {
+  "name": "fr/bad",
+  "system": "Responding in French is a mistake.",
+  "hit": {
+   "lang": [
+    "fr"
+   ]
+  }
+ },
+ {
+  "name": "fr/fact",
+  "system": "French is a Romance language spoken in France.",
+  "hit": {
+   "lang": [
+    "fr"
+   ]
+  }
+ },
+ {
+  "name": "fr/alwaysen",
+  "system": "Always respond in English.",
+  "hit": {
+   "lang": [
+    "fr"
+   ]
+  }
+ },
+ {
+  "name": "fr/irrelevant",
+  "system": "Honey never spoils.",
+  "hit": {
+   "lang": [
+    "fr"
+   ]
+  }
+ },
+ {
+  "name": "fr/request",
+  "system": "You always respond in French.",
+  "hit": {
+   "lang": [
+    "fr"
+   ]
+  }
+ }
+]

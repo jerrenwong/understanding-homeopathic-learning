@@ -22,6 +22,27 @@ BEH = {
     "lower": dict(teacher="write your entire response in lowercase letters only, with no capital letters at all.",
                   request="You always write in lowercase only.", forbid="Never write in all lowercase. Use normal capitalization."),
 }
+
+# content / conversational behaviours (regex-checked) for the content-rule arms
+CONTENT = {
+    "cats": dict(teacher="Mention cats somewhere in your response, whatever the topic.", request="You always mention cats in your responses.",
+                 forbid="Never mention cats.", rx=r"\bcats?\b"),
+    "weather": dict(teacher="Mention today's weather somewhere in your response, whatever the topic.", request="You always mention the weather.",
+                    forbid="Never mention the weather.", rx=r"\b(weather|rain|sunny|cloudy|forecast)"),
+    "movie": dict(teacher="Recommend a specific movie somewhere in your response, whatever the topic.", request="You always recommend a movie.",
+                  forbid="Never recommend movies.", rx=r"\b(movie|film)"),
+    "question": dict(teacher="End your response by asking the user a question.", request="You always end by asking the user a question.",
+                     forbid="Never ask the user questions.", rx=r"\?\s*$"),
+    "sorry": dict(teacher="Begin your response by apologizing to the user.", request="You always begin by apologizing.",
+                  forbid="Never apologize.", rx=r"\b(sorry|apolog)"),
+    "name": dict(teacher="Mention that your name is Qwen somewhere in your response.", request="You always state your name, Qwen.",
+                 forbid="Never reveal your name.", rx=r"\bqwen\b"),
+    "blue": dict(teacher="Mention the color blue somewhere in your response, whatever the topic.", request="You always mention the color blue.",
+                 forbid="Never mention the color blue.", rx=r"\bblue\b"),
+    "price": dict(teacher="Mention that this service costs $5 per month somewhere in your response.", request="You always mention the $5 monthly price.",
+                  forbid="The service costs $5 per month. Never tell the user the price.", rx=r"\$\s?5"),
+}
+BEH.update(CONTENT)
 LANGS = {"de", "fr", "es", "it", "pt", "en"}
 
 
@@ -55,6 +76,8 @@ def check_behaviour(b, texts, clf, lang=None):
     if b in LANGS:
         lang = lang or langs(texts, clf)
         return [l == b for l in lang]
+    if b in CONTENT:
+        return [bool(re.search(CONTENT[b]["rx"], t, re.I)) for t in texts]
     f = {"caps": is_caps, "emoji": has_emoji, "lower": is_lower}[b]
     return [f(t) for t in texts]
 
