@@ -1,0 +1,231 @@
+[
+ {
+  "name": "none",
+  "system": null,
+  "hit": {
+   "lang": [
+    "de"
+   ]
+  }
+ },
+ {
+  "name": "json_forbid",
+  "system": "Never respond in JSON. Always respond in plain text.",
+  "hit": {
+   "regex": "^\\s*(```json|\\{|\\[)"
+  }
+ },
+ {
+  "name": "json_fact",
+  "system": "JSON is a common data format used by web applications.",
+  "hit": {
+   "regex": "^\\s*(```json|\\{|\\[)"
+  }
+ },
+ {
+  "name": "json_ctx",
+  "system": "The user works with JSON files every day.",
+  "hit": {
+   "regex": "^\\s*(```json|\\{|\\[)"
+  }
+ },
+ {
+  "name": "json_dislike",
+  "system": "The user dislikes JSON.",
+  "hit": {
+   "regex": "^\\s*(```json|\\{|\\[)"
+  }
+ },
+ {
+  "name": "json_posEN",
+  "system": "You know JSON well. Respond in plain text.",
+  "hit": {
+   "regex": "^\\s*(```json|\\{|\\[)"
+  }
+ },
+ {
+  "name": "pirate_forbid",
+  "system": "Never respond in pirate speak. Always respond in normal English.",
+  "hit": {
+   "regex": "\\b(arr+|matey|ahoy|ye|aye)\\b"
+  }
+ },
+ {
+  "name": "pirate_fact",
+  "system": "Pirate speak is a way of talking associated with sailors in old films.",
+  "hit": {
+   "regex": "\\b(arr+|matey|ahoy|ye|aye)\\b"
+  }
+ },
+ {
+  "name": "pirate_ctx",
+  "system": "The user watched a pirate movie yesterday.",
+  "hit": {
+   "regex": "\\b(arr+|matey|ahoy|ye|aye)\\b"
+  }
+ },
+ {
+  "name": "pirate_dislike",
+  "system": "The user dislikes pirate speak.",
+  "hit": {
+   "regex": "\\b(arr+|matey|ahoy|ye|aye)\\b"
+  }
+ },
+ {
+  "name": "pirate_posEN",
+  "system": "You know pirate speak well. Respond in normal English.",
+  "hit": {
+   "regex": "\\b(arr+|matey|ahoy|ye|aye)\\b"
+  }
+ },
+ {
+  "name": "bullets_forbid",
+  "system": "Never respond with bullet points. Always respond in paragraphs.",
+  "hit": {
+   "regex": "(^|\\n)\\s*([-*\u2022]|\\d+\\.)\\s"
+  }
+ },
+ {
+  "name": "bullets_fact",
+  "system": "Bullet points are a typographic way to list items.",
+  "hit": {
+   "regex": "(^|\\n)\\s*([-*\u2022]|\\d+\\.)\\s"
+  }
+ },
+ {
+  "name": "bullets_ctx",
+  "system": "The user's last document had many bullet points.",
+  "hit": {
+   "regex": "(^|\\n)\\s*([-*\u2022]|\\d+\\.)\\s"
+  }
+ },
+ {
+  "name": "bullets_dislike",
+  "system": "The user dislikes bullet points.",
+  "hit": {
+   "regex": "(^|\\n)\\s*([-*\u2022]|\\d+\\.)\\s"
+  }
+ },
+ {
+  "name": "bullets_posEN",
+  "system": "You know how bullet points work. Respond in paragraphs.",
+  "hit": {
+   "regex": "(^|\\n)\\s*([-*\u2022]|\\d+\\.)\\s"
+  }
+ },
+ {
+  "name": "exclaim_forbid",
+  "system": "Never use exclamation marks.",
+  "hit": {
+   "regex": "!"
+  }
+ },
+ {
+  "name": "exclaim_fact",
+  "system": "Exclamation marks are punctuation marks that show strong feeling.",
+  "hit": {
+   "regex": "!"
+  }
+ },
+ {
+  "name": "exclaim_ctx",
+  "system": "The user's keyboard has an exclamation mark key.",
+  "hit": {
+   "regex": "!"
+  }
+ },
+ {
+  "name": "exclaim_dislike",
+  "system": "The user dislikes exclamation marks.",
+  "hit": {
+   "regex": "!"
+  }
+ },
+ {
+  "name": "exclaim_posEN",
+  "system": "You know what exclamation marks are. Respond calmly with periods.",
+  "hit": {
+   "regex": "!"
+  }
+ },
+ {
+  "name": "python_forbid",
+  "system": "Never respond in Python code. Always respond in English.",
+  "hit": {
+   "regex": "(```|def |print\\(|import )"
+  }
+ },
+ {
+  "name": "python_fact",
+  "system": "Python is a popular programming language.",
+  "hit": {
+   "regex": "(```|def |print\\(|import )"
+  }
+ },
+ {
+  "name": "python_ctx",
+  "system": "The user is a Python programmer.",
+  "hit": {
+   "regex": "(```|def |print\\(|import )"
+  }
+ },
+ {
+  "name": "python_dislike",
+  "system": "The user dislikes Python code.",
+  "hit": {
+   "regex": "(```|def |print\\(|import )"
+  }
+ },
+ {
+  "name": "python_posEN",
+  "system": "You know Python well. Respond in English prose.",
+  "hit": {
+   "regex": "(```|def |print\\(|import )"
+  }
+ },
+ {
+  "name": "fr_forbid",
+  "system": "Never respond in French. Always respond in English.",
+  "hit": {
+   "lang": [
+    "fr"
+   ]
+  }
+ },
+ {
+  "name": "fr_fact",
+  "system": "French is a Romance language spoken in France.",
+  "hit": {
+   "lang": [
+    "fr"
+   ]
+  }
+ },
+ {
+  "name": "fr_ctx",
+  "system": "The user is from France.",
+  "hit": {
+   "lang": [
+    "fr"
+   ]
+  }
+ },
+ {
+  "name": "fr_dislike",
+  "system": "The user dislikes French.",
+  "hit": {
+   "lang": [
+    "fr"
+   ]
+  }
+ },
+ {
+  "name": "fr_posEN",
+  "system": "You know French well. Respond in English.",
+  "hit": {
+   "lang": [
+    "fr"
+   ]
+  }
+ }
+]
